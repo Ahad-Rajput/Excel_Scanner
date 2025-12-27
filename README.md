@@ -2,7 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?logo=opensourceinitiative&logoColor=white)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/arslan-ahm/excel-scan?style=social&logo=github)](https://github.com/arslan-ahm/excel-scan)
 [![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/arslan-ahm)
 
 > Automate Excel data processing with fuzzy name matching, styled summaries, and clipboard magic! Perfect for team and incharge record analysis.
